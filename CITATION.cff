@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use honeypot-lite in your research or work, please cite it as below."
+title: "honeypot-lite - real-time trap for scanners and brute-forcers"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/honeypot-lite"
+url: "https://github.com/amanvicky/honeypot-lite"
+abstract: "A defensive real-time trap for scanners and brute-forcers: fake SSH banner, telnet-style login and HTTP service, live attack feed, and JSONL forensics."
+keywords:
+  - honeypot
+  - intrusion-detection
+  - blue-team
+  - cybersecurity
+  - python

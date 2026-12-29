@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a problem with a trap service, the attack feed, or forensic logging
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never attach captured credentials, live payloads, or unredacted
+        forensic logs. Redact third-party personal data first.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can it be reproduced?
+      description: Deployment shape and the traffic pattern that triggers it. Synthetic examples only.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Python version, which trap services were enabled.
+    validations:
+      required: true
